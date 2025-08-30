@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" id="top">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz — Psychoanalytic Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <div class="brand"><span class="dot"></span> <span>Psychoanalytic Hub</span></div>
+    <button id="menuToggle" class="menu-toggle" aria-label="Toggle Menu">Menu</button>
+    <nav id="navLinks" class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="personality.html">Personality</a>
+      <a href="psychoanalysis.html">Psychoanalysis</a>
+      <a href="levels.html">Levels of Mind</a>
+      <a href="structure.html">Id–Ego–Superego</a>
+      <a href="stages.html">Psychosexual Stages</a>
+      <a href="defenses.html">Defense Mechanisms</a>
+      <a href="quiz.html">Quiz</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+
+<section class="section">
+  <div class="kicker">Check your learning</div>
+  <h2>Quick Quiz (12 MCQs)</h2>
+  <p class="lead">Choose the best answer. Hover/tap options if you need more space.</p>
+</section>
+
+<section class="section">
+  <form id="quizForm" class="grid">
+    <!-- q1 -->
+    <div class="card" style="grid-column: span 6;">
+      <h4>1) Personality mainly refers to</h4>
+      <label><input type="radio" name="q1" value="a"> A random set of behaviors</label><br>
+      <label><input type="radio" name="q1" value="b"> Enduring patterns of thoughts, feelings, and actions</label><br>
+      <label><input type="radio" name="q1" value="c"> Purely genetic traits</label>
+    </div>
+
+    <!-- q2 -->
+    <div class="card" style="grid-column: span 6;">
+      <h4>2) The technique where clients say whatever comes to mind is</h4>
+      <label><input type="radio" name="q2" value="a"> Projection</label><br>
+      <label><input type="radio" name="q2" value="b"> Rationalization</label><br>
+      <label><input type="radio" name="q2" value="c"> Free association</label>
+    </div>
+
+    <!-- q3 -->
+    <div class="card" style="grid-column: span 6;">
+      <h4>3) Which level holds easily retrievable memories?</h4>
+      <label><input type="radio" name="q3" value="a"> Preconscious</label><br>
+      <label><input type="radio" name="q3" value="b"> Unconscious</label><br>
+      <label><input type="radio" name="q3" value="c"> Conscious</label>
+    </div>
+
+    <!-- q4 -->
+    <div class="card" style="grid-column: span 6;">
+      <h4>4) The Id operates on the</h4>
+      <label><input type="radio" name="q4" value="a"> Morality principle</label><br>
+      <label><input type="radio" name="q4" value="b"> Reality principle</label><br>
+      <label><input type="radio" name="q4" value="c"> Pleasure principle</label>
+    </div>
+
+    <!-- q5 -->
+    <div class="card" style="grid-column: span 6;">
+      <h4>5) The Ego’s job is to</h4>
+      <label><input type="radio" name="q5" value="a"> Punish the Id</label><br>
+      <label><input type="radio" name="q5" value="b"> Mediate between Id and Superego</label><br>
+      <label><input type="radio" name="q5" value="c"> Ignore reality</label>
+    </div>
+
+    <!-- q6 -->
+    <div class="card" style="grid-column: span 6;">
+      <h4>6) Over‑strict toilet training is linked with</h4>
+      <label><input type="radio" name="q6" value="a"> Oral fixation</label><br>
+      <label><input type="radio" name="q6" value="b"> Genital fixation</label><br>
+      <label><input type="radio" name="q6" value="c"> Latency</label><br>
+      <label><input type="radio" name="q6" value="d"> Anal‑retentive traits</label>
+    </div>
+
+    <!-- q7 -->
+    <div class="card" style="grid-column: span 6;">
+      <h4>7) Denial involves</h4>
+      <label><input type="radio" name="q7" value="a"> Blocking reality from awareness</label><br>
+      <label><input type="radio" name="q7" value="b"> Redirecting anger to a safer target</label><br>
+      <label><input type="radio" name="q7" value="c"> Attributing one’s faults to others</label>
+    </div>
+
+    <!-- q8 -->
+    <div class="card" style="grid-column: span 6;">
+      <h4>8) In Freud’s model, the Superego is associated with</h4>
+      <label><input type="radio" name="q8" value="a"> Immediate gratification</label><br>
+      <label><input type="radio" name="q8" value="b"> Pure logic</label><br>
+      <label><input type="radio" name="q8" value="c"> Internalized ideals and guilt/pride</label>
+    </div>
+
+    <!-- q9 -->
+    <div class="card" style="grid-column: span 6;">
+      <h4>9) The stage focused on skills and peers is</h4>
+      <label><input type="radio" name="q9" value="a"> Phallic</label><br>
+      <label><input type="radio" name="q9" value="b"> Latency</label><br>
+      <label><input type="radio" name="q9" value="c"> Anal</label>
+    </div>
+
+    <!-- q10 -->
+    <div class="card" style="grid-column: span 6;">
+      <h4>10) A slip of the tongue may point to</h4>
+      <label><input type="radio" name="q10" value="a"> Conscious processing</label><br>
+      <label><input type="radio" name="q10" value="b"> Sensory memory</label><br>
+      <label><input type="radio" name="q10" value="c"> Classical conditioning</label><br>
+      <label><input type="radio" name="q10" value="d"> Unconscious motives</label>
+    </div>
+
+    <!-- q11 -->
+    <div class="card" style="grid-column: span 6;">
+      <h4>11) Which is <em>not</em> a defense described here?</h4>
+      <label><input type="radio" name="q11" value="a"> Sublimation</label><br>
+      <label><input type="radio" name="q11" value="b"> Regression</label><br>
+      <label><input type="radio" name="q11" value="c"> Projection</label>
+    </div>
+
+    <!-- q12 -->
+    <div class="card" style="grid-column: span 6;">
+      <h4>12) The Ego follows the</h4>
+      <label><input type="radio" name="q12" value="a"> Pleasure principle</label><br>
+      <label><input type="radio" name="q12" value="b"> Morality principle</label><br>
+      <label><input type="radio" name="q12" value="c"> Reality principle</label>
+    </div>
+  </form>
+
+  <div class="mt-2">
+    <button class="btn" onclick="gradeQuiz()">Submit</button>
+    <div id="results" class="mt-2" style="font-weight:800;"></div>
+  </div>
+
+  <div id="explanations" class="callout mt-2" style="display:none;">
+    <strong>Explanations:</strong>
+    <ul>
+      <li>Id = pleasure; Ego = reality; Superego = morality.</li>
+      <li>Preconscious is easily retrievable; unconscious is kept out of awareness.</li>
+      <li>Anal‑retentive traits linked to strict toilet training.</li>
+      <li>Denial blocks reality; displacement redirects; projection attributes to others.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-quote">
+      “The mind is like an iceberg; most of it lies beneath the surface.” – Sigmund Freud
+    </div>
+    <div class="mt-1">
+     <a href="#top" class="btn" style="margin-left:.5rem;">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+<script src="scripts.js"></script>
+</body>
+</html>
